@@ -1,11 +1,10 @@
 --- INSERT TABLE
 
     insert into student(sid,sname,age) 
-    values(101,'Sekhar',22);
+    values(101,'Sekhar',21);
 
     insert into student(sid,sname,age) 
-    values(102,'Ravi',24);
-
+    values(102,'Ravi',22);
 
 
 --- UPDATE TABLE
@@ -14,10 +13,10 @@
 
     update student set sname='Rakesh' where sname='Ravi';
 
---- DELETE TABLE
 
-    delete  from student;
+--- DELETE TABLE 
 
-    delete from student where sid=101;
 
-    
+  delete from student;
+
+  delete from student where sid=101;
